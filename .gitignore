@@ -1,0 +1,26 @@
+# Binaries & Build Artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Runtime Data
+logs/
+*.log
+uploads/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
